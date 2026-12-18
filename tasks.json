@@ -1,0 +1,25 @@
+[
+    {
+        "title": "morning wake up 5am",
+        "completed": true
+    },
+    {
+        "title": "study @ 5am",
+        "completed": false
+    },
+    {
+        "title": "buy a bluetooth",
+        "completed": false
+    },
+    {
+        "title": "wakeup 5am",
+        "deadline": "2026-12-19",
+        "completed": false
+    },
+    {
+        "title": "study python",
+        "deadline": "2026-12-19",
+        "priority": "Medium",
+        "completed": false
+    }
+]
